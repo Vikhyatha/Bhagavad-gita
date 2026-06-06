@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Kumar+One&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Kumar One", serif;
+}
+
+.unselectable {
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container styling */
+.container {
+    position: relative;
+    background: url("https://blog.cdn.level.game/2024/08/krishna-quotes-in-english-1.webp") no-repeat center center/cover;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* Wallpaper overlay */
+.wallpaper {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 200vw;
+    height: 200vh;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8));
+    z-index: 1;
+}
+
+/* Navbar inside the container */
+.navbar {
+    position: absolute;
+    top: 2vw; /* Adjust the top distance for the navbar */
+    left: 2vw; /* Left corner of the container */
+    padding: 1vw;
+    color: white;
+    z-index: 2;
+    font-size: 1.2vw;
+}
+
+/* Shloka Box styling */
+.shloka-box {
+    font-size: 2vw;
+    padding: 2vw;
+    color: white;
+    width: 60vw;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 8vw;
+    box-shadow: rgb(0, 0, 0, 0.4) 0 5px 5px;
+    background: rgba(80, 37, 14, 0.7);
+    z-index: 2;
+    margin-top: 2vw; /* Adjust space from the top of the container */
+}
+.back-btn {
+    padding: 1vw 2vw;
+    background-color: rgba(0,0,0,0.7);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.2vw;
+    cursor: pointer;
+    transition: 0.3s;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    z-index: 10;
+}
+
+.back-btn:hover {
+    background-color: rgba(0,0,0,0.9);
+    scale: 1.1;
+}
+
+/* Generate Box styling */
+.generate-box {
+    font-size: 2vw;
+    padding: 1vw;
+    color: white;
+    width: 30vw;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 2vw;
+    box-shadow: rgb(0, 0, 0, 0.4) 0 5px 5px;
+    background: rgba(80, 37, 14, 0.7);
+    position: relative;
+    z-index: 2;
+    margin-top: 4vw; /* Space between the generate box and shloka box */
+}
+
+#generate-image {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: none;
+    z-index: 3;
+    max-width: 50vw;
+    max-height: 50vh;
+}
+
+.image-container {
+    display: none;
+    margin-top: 20px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 3;
+}
+
+/* Image styling */
+.generate-image {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+/* Button styling */
+button {
+    color: rgba(80, 37, 14, 0.7);
+    padding: 1vw;
+    border-radius: 20px;
+    font-size: 1vw;
+    text-align: center;
+    border: 0.3vw solid rgb(38, 17, 6);
+    box-shadow: rgb(0, 0, 0, 0.4) 0 5px 5px;
+    transition: 0.2s ease-in-out;
+}
+
+button:hover {
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    box-shadow: 0;
+    scale: 1.1;
+    border: 0.3vw solid rgba(80, 37, 14, 0.7);
+    color: rgb(38, 17, 6);
+}
+
+/* Responsive Design */
+@media only screen and (max-width: 768px) {
+    .shloka-box, .generate-box {
+        width: 85vw;
+        font-size: 3vw;
+    }
+    .container {
+        padding: 0;
+    }
+    button {
+        font-size: 2vw;
+        padding: 2vw;
+    }
+}

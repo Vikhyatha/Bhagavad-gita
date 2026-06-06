@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="images.png">
+    <title>Shloka</title> 
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="navbar unselectable">
+        <ul>
+            <li onclick="navClick('1')">Shloka-1</li>
+            <li onclick="navClick('2')">Shloka-2</li>
+            <li onclick="navClick('3')">Shloka-3</li>
+            <li onclick="navClick('4')">Shloka-4</li>
+            <li onclick="navClick('5')">Shloka-5</li>
+            <li onclick="navClick('6')">Shloka-6</li>
+            <li onclick="navClick('7')">Shloka-7</li>
+            <li onclick="navClick('8')">Shloka-8</li>
+            <li onclick="navClick('9')">Shloka-9</li>
+            <li onclick="navClick('10')">Shloka-10</li>
+        </ul>
+    </div>
+    <div class="container">
+    <div class="wallpaper"></div>
+    <div class="shloka1">
+        <p class="shloka-box" id="shloka-box">
+            अर्जुन उवाच स्थितप्रज्ञस्य का भाषा समाधिस्थस्य केशव |
+            <br> स्थितधी: किं प्रभाषेत किमासीत व्रजेत किम् ||
+        </p>
+         <p class="meaning-box" id="meaning-box">
+           Meanings
+        </p>
+         <audio id="audPlayer" controls>
+            <source src="https://www.holy-bhagavad-gita.org/public/audio/002_054.mp3" type="audio/mpeg">
+        </audio>
+        <div class="buttons">
+            <button onclick="changeText('1')">Telugu</button>
+            <button onclick="changeText('2')">Bengali</button>
+            <button onclick="changeText('3')">Kannada</button>
+        </div>
+        <p class="Word-to-word" id="Word-to-word-box">
+            Word-to-word meaning
+        </p>    
+        </div>
+        </div>
+        <button onclick="goback()"  class="back-btn">Back to Main Page</button>
+        <script>
+            function goback() {
+                window.location.href='front.html';
+            }
+        </script>
+</body>
+<script type="module" src="script.js"></script>
+</html>

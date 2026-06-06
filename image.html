@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="images.png">
+    <title>Shloka Generator</title>
+    <link rel="stylesheet" href="imagestyles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <div class="navbar unselectable">
+        <ul>
+            <li onclick="navClick(1)">Shloka-1</li>
+            <li onclick="navClick(2)">Shloka-2</li>
+            <li onclick="navClick(3)">Shloka-3</li>
+            <li onclick="navClick(4)">Shloka-4</li>
+            <li onclick="navClick(5)">Shloka-5</li>
+            <li onclick="navClick(6)">Shloka-6</li>
+            <li onclick="navClick(7)">Shloka-7</li>
+            <li onclick="navClick(8)">Shloka-8</li>
+            <li onclick="navClick(9)">Shloka-9</li>
+            <li onclick="navClick(10)">Shloka-10</li>
+        </ul>
+    </div>   
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="shloka-box" id="shloka-text">
+            <!-- Shloka text will be dynamically added here -->
+            अर्जुन उवाच स्थितप्रज्ञस्य का भाषा समाधिस्थस्य केशव |
+            <br> स्थितधी: किं प्रभाषेत किमासीत व्रजेत किम् ||
+        </div>
+        <div id="generate-image" style="display: none;">
+            <img src="" alt="generate Image" id="image" style="max-width: 100%; height: auto;" />
+        </div>
+    </div>
+    <button onclick="goback()"  class="back-btn">Back to Main Page</button>
+        <script>
+            function goback() {
+                window.location.href='front.html';
+            }
+        </script>
+    <script src="scriptimage.js" type="module"></script>
+</body>
+</html>
